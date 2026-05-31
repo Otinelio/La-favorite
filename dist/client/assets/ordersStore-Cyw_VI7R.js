@@ -1,0 +1,1 @@
+const a="lafavorite_orders",i={list(){if(typeof window>"u")return[];try{return JSON.parse(localStorage.getItem(a)||"[]")}catch{return[]}},save(t){localStorage.setItem(a,JSON.stringify(t))},add(t){const e=this.list();e.unshift(t),this.save(e)},updateStatus(t,e){const r=this.list().map(s=>s.id===t?{...s,status:e}:s);this.save(r)}};export{i as o};

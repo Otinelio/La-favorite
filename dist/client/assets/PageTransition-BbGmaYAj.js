@@ -1,0 +1,1 @@
+import{l as t,m as a}from"./index-BSSXTBY5.js";function n({children:i}){return t.jsx(a.div,{initial:{opacity:0,y:20},animate:{opacity:1,y:0},exit:{opacity:0,y:-10},transition:{duration:.4,ease:"easeOut"},children:i})}export{n as P};
