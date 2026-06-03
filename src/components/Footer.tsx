@@ -8,9 +8,12 @@ export function Footer() {
       <div className="wax-pattern absolute inset-0" />
       <div className="relative max-w-7xl mx-auto px-6 py-16 grid md:grid-cols-4 gap-10">
         <div>
-          <div className="flex items-center gap-2 mb-3">
-            <Crown size={26} style={{ color: 'var(--gold)' }} />
-            <span className="text-2xl font-bold" style={{ fontFamily: 'var(--font-display)' }}>La Favorite</span>
+          <div className="flex items-center gap-3 mb-3">
+            <img
+              src="/logo_LaFavorite.png"
+              alt="Logo La Favorite"
+              className="h-24 w-auto rounded-md border border-white/20 bg-white/5"
+            />
           </div>
           <p className="italic text-sm opacity-90" style={{ color: 'var(--gold)' }}>
             Là où chaque client est un privilégié

@@ -39,32 +39,32 @@
 }
 
 :root {
-  --bordeaux: #8B2332;
-  --gold: #C5A059;
-  --cream: #F9F4E8;
-  --olive: #6B7042;
-  --charcoal: #2C2C2C;
+  --bordeaux: #D84AE0;
+  --gold: #F5A0FF;
+  --cream: #F8E3FF;
+  --olive: #7C4EB0;
+  --charcoal: #21042A;
 
   --radius: 0.5rem;
-  --background: #F9F4E8;
-  --foreground: #2C2C2C;
-  --card: #ffffff;
-  --card-foreground: #2C2C2C;
-  --popover: #ffffff;
-  --popover-foreground: #2C2C2C;
-  --primary: #8B2332;
-  --primary-foreground: #F9F4E8;
-  --secondary: #C5A059;
-  --secondary-foreground: #2C2C2C;
-  --muted: #efe7d3;
-  --muted-foreground: #6b6b6b;
-  --accent: #C5A059;
-  --accent-foreground: #2C2C2C;
-  --destructive: #b91c1c;
-  --destructive-foreground: #ffffff;
-  --border: #e6dcc4;
-  --input: #e6dcc4;
-  --ring: #C5A059;
+  --background: #FBEEFF;
+  --foreground: #21042A;
+  --card: #FFFFFF;
+  --card-foreground: #21042A;
+  --popover: #FFFFFF;
+  --popover-foreground: #21042A;
+  --primary: #D84AE0;
+  --primary-foreground: #FFFFFF;
+  --secondary: #F5A0FF;
+  --secondary-foreground: #21042A;
+  --muted: #F5E1FF;
+  --muted-foreground: #7B4D8A;
+  --accent: #E958E8;
+  --accent-foreground: #21042A;
+  --destructive: #FF6AF1;
+  --destructive-foreground: #21042A;
+  --border: #E3C0EF;
+  --input: #F5E1FF;
+  --ring: #E958E8;
 }
 
 @layer base {
@@ -108,7 +108,7 @@
   100% { background-position: 200% 0; }
 }
 .shimmer-text {
-  background: linear-gradient(90deg, #C5A059 0%, #fff3c6 50%, #C5A059 100%);
+  background: linear-gradient(90deg, #D84AE0 0%, #F5A0FF 50%, #D84AE0 100%);
   background-size: 200% 100%;
   -webkit-background-clip: text;
   background-clip: text;

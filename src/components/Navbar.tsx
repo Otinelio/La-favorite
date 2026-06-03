@@ -35,15 +35,13 @@ export function Navbar() {
         boxShadow: solid ? '0 4px 20px rgba(0,0,0,0.08)' : 'none',
       }}
     >
-      <div className="max-w-7xl mx-auto px-5 py-4 flex items-center justify-between">
-        <Link to="/" className="flex items-center gap-2 group">
-          <Crown size={26} style={{ color: 'var(--gold)' }} />
-          <span
-            className="text-2xl md:text-3xl font-bold tracking-tight"
-            style={{ fontFamily: 'var(--font-display)', color: solid ? 'var(--bordeaux)' : '#fff' }}
-          >
-            La Favorite
-          </span>
+      <div className="max-w-7xl mx-auto px-5 py-2 flex items-center justify-between">
+        <Link to="/" className="flex items-center gap-3 group">
+          <img
+            src="/logo_LaFavorite.png"
+            alt="Logo La Favorite"
+            className="h-16 w-auto rounded-md border border-white/20 bg-white/5"
+          />
         </Link>
 
         <nav className="hidden lg:flex items-center gap-8">
